@@ -1,0 +1,36 @@
+usage: riecoin-cpu [-h] (--mine | --self-test | --version)
+                   [--console {auto,table,lines}] [--no-color]
+                   [--ifma {auto,off}] [--mode {pool,solo}]
+                   [--config FILE] [--state-dir DIRECTORY]
+                   [--attachment FILE] [--threads COUNT]
+                   [--control-token TOKEN]
+
+Horizon RC8 Riecoin CPU; standalone pool/solo miner with runtime ISA admission
+
+options:
+  -h, --help            show this help message and exit
+  --mine                mine in foreground until Q/Ctrl+C requests a safe stop
+  --self-test           run a local CPU check with a 3-second benchmark limit;
+                        no pool or wallet connection
+  --version             verify payload integrity, print its package manifest
+                        and exit
+  --console {auto,table,lines}
+                        auto: dashboard on a terminal; table: dashboard;
+                        lines: append-only text (default: auto)
+  --no-color            disable dashboard colors (default: colors enabled)
+  --ifma {auto,off}     override cpu_ifma: auto requires CPU/OS admission; off
+                        disables IFMA (default: config, then auto)
+  --mode {pool,solo}    pool: Stratum; solo: wallet
+                        getblocktemplate/submitblock RPC (default: pool)
+  --config FILE         single pool/solo JSON file (default: config.json
+                        beside the CPU CLI)
+  --state-dir DIRECTORY
+                        private logs/control state; separate directory per
+                        instance (default: ~/.horizon-riecoin/cpu)
+  --attachment FILE     write GUI observer attachment metadata here (default:
+                        attachment.json in --state-dir)
+  --threads COUNT       positive total-worker override across selected CPUs
+                        (default: cpu.devices startup threads in config.json)
+  --control-token TOKEN
+                        ownership token for authenticated control files; do
+                        not share it (default: newly generated per invocation)

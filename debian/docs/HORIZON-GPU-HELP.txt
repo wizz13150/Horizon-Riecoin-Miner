@@ -1,0 +1,48 @@
+usage: riecoin-gpu [-help] (--version | --check | --self-test | --mine |
+                   --status | --stop | --prepare-data DIRECTORY |
+                   --list-devices) [--data-dir DATA_DIR] [--basis BASIS]
+                   [--mode {pool,solo}] [--config FILE]
+                   [--state-dir STATE_DIR] [--duration SECONDS]
+                   [--session-seconds SECONDS] [--json]
+                   [--console {auto,table,lines}] [--no-color]
+
+Horizon RC8 Riecoin GPU - standalone Debian pool or wallet-solo miner; no UI
+required.
+
+options:
+  -help, --help, -h     show this help and exit
+  --version             print the CLI build label and exit
+  --check               verify package/config and selected NVIDIA identities;
+                        no mining or pool connection
+  --self-test           run backend protocol/proof tests; no pool or GPU work
+  --mine                mine in foreground; Ctrl+C requests a graceful drain
+  --status              show the owned GPU children status
+  --stop                request graceful stop of only owned children in
+                        --state-dir
+  --prepare-data DIRECTORY
+                        generate and SHA-256-verify deterministic tables
+                        locally; no GPU or pool needed
+  --list-devices        list all detected NVIDIA GPUs with 1-based IDs/UUIDs;
+                        no mining
+  --data-dir DATA_DIR   deterministic base/wide table directory (default:
+                        prepared/data/riecoin beside CLI)
+  --basis BASIS         admitted prime/inverse .rcpi table file (default:
+                        bundled prepared/backend basis)
+  --mode {pool,solo}    pool (default) or wallet solo via
+                        getblocktemplate/submitblock
+  --config FILE         one editable pool/solo configuration (default:
+                        config.json beside this CLI)
+  --state-dir STATE_DIR
+                        private logs/control state; separate directory per
+                        instance (default: ~/.horizon-riecoin/gpu)
+  --duration SECONDS    nonnegative seconds before drain, including startup
+                        (default: 0 = continuous)
+  --session-seconds SECONDS
+                        maximum GPU work duration, >=30; default 3600; new
+                        network work can end it earlier
+  --json                emit filtered JSON events instead of the readable
+                        console (default: readable)
+  --console {auto,table,lines}
+                        auto: dashboard on a terminal; table: dashboard;
+                        lines: append-only text (default: auto)
+  --no-color            disable dashboard colors (default: colors enabled)

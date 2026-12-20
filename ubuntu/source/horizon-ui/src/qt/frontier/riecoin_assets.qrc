@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/frontier">
+    <file alias="app-icon.png">../../../share/pixmaps/riecoin-official-horizon.png</file>
+    <file alias="chevron-down.svg">chevron-down.svg</file>
+    <file alias="chevron-up.svg">chevron-up.svg</file>
+    <file alias="riecoin-logo.png">../../../share/pixmaps/riecoin-official-horizon.png</file>
+  </qresource>
+</RCC>

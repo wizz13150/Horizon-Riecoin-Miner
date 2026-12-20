@@ -1,0 +1,8 @@
+{
+  "schema": "horizon-native-cpu-package-v1",
+  "release": "RC9",
+  "implementation": "Horizon native CPU; source-derived rieMiner 2507 with Horizon extensions",
+  "executable": "horizon-riecoin-cpu",
+  "sha256": "11d625507edc16077ef4bd0499496cdc96833094a1c6a3564c4777c13f8ac361",
+  "qualification": "Finite arithmetic and cooperative lifecycle tests passed; no throughput/stability claim"
+}

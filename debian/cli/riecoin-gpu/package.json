@@ -1,0 +1,16 @@
+{
+  "schema": "horizon-riecoin-cli-package-v1",
+  "engine": "gpu",
+  "release": "RC9",
+  "platforms": {
+    "linux-x64": {
+      "backend": "bin/riecoin-network-backend",
+      "stage": "bin/riecoin-r346",
+      "sha256": {
+        "bin/data-generator": "7DCE7C4BE6067E5796A4C9FC75BE31157FD9D2B2CD16716F13C7A2E0C831CBA8",
+        "bin/riecoin-network-backend": "C9901C3CBDCBCF487BD1A00E257A736B5FA31F1614EEF7BFD27173EA16C6BBE5",
+        "bin/riecoin-r346": "240C001E409E28E88C4C4B15DAE6720486C0C23BE971A4BB7F2173EE89D59F03"
+      }
+    }
+  }
+}

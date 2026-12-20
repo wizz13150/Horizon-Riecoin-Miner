@@ -1,0 +1,297 @@
+{
+  "schema": "horizon-debian-source-build-v1",
+  "cpu_sha256": "C37E2AA7972FF86F44DE3E608852AD0881E277BF96EDC0416477DDBA4B4F4ADA",
+  "gpu_backend_sha256": "C9901C3CBDCBCF487BD1A00E257A736B5FA31F1614EEF7BFD27173EA16C6BBE5",
+  "source_entries": [
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_ifma_bridge.cpp",
+      "sha256": "B7D8CEC2A33C161ED549FE56FF16FDD1B89E8535805CEA78E9A32BF952F02871"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_additional_hit_capacity.hpp",
+      "sha256": "FB0B3CCF33E8FDC8571C4D659917807380C397DA22F08340BA89E414ADA4AB2F"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/riecoin_strict_science_q9.hpp",
+      "sha256": "B237A72230FB66BA20B48B663610D0BE8FD144D5E6BCC1223937F0FCF2590A01"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_periodic_words.hpp",
+      "sha256": "E4ADB696D805CD84F7ED3BEB056487E8FE738C8918ABB634C99F4BCE4378B2AC"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_experimental_primorial.hpp",
+      "sha256": "FA8FAD387440856A278D789B3DB2B2567AAFFB24CBD2780D0EA10D8FABE3DD15"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/API.cpp",
+      "sha256": "7FCC3919373387BA62BAC730F3E96C415CDCBF285AC440739DC54AA8CFD0953F"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_affine_words.hpp",
+      "sha256": "B53153406083C193BC7459494195993C73AACDB780F1DD6F26C72CB8AD4FBE86"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/tools.cpp",
+      "sha256": "B73BDC3B244F6B30CE1529A04E05B14A8C9C08A6E10A6A1A59E6016093677CA3"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/horizon_native.hpp",
+      "sha256": "D4801FC9A9F795B391286994DA2B814C32C0510193B865AAE8178BACFA3C5818"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_affine_prime_axis.hpp",
+      "sha256": "D1E2DB58A680F7DF8895398F13CE44D7B80DD023AE0B4E6EBEB678E4047253E7"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_hit_buckets.hpp",
+      "sha256": "3C4467800CC0DCA77F2C38888409A3E217F61FA45D4FF15B51BE3E3B5541549C"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/main.cpp",
+      "sha256": "422F12878DF1A24DD7497650326B4BA00E8C9041946F8E8545DB63D44246E900"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_nonce_v1.hpp",
+      "sha256": "056DEC302866559E3F31645B95AADDDDA428047BE9084202566D2FB8F54E0D67"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/API.hpp",
+      "sha256": "910C1E4C4655A63F2143D64615027E0198BB2E36EFCC572834828355F3E4D6D5"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_thread_budget.hpp",
+      "sha256": "682A12CF8D4229BFAAA1D9C4DDBA9FDC68362B7951E912FF2CC38DE75752A186"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/GBTClient.cpp",
+      "sha256": "BEB64CF587287BB5CD9E3047D0F5C4F55B5B8CC1EE3CB374E63C3C35A009E223"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_worker_placement.hpp",
+      "sha256": "66C8496BBC39808D340C677387F11394B9FD251411835AD0FAD99C3D2EF58F18"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_sparse_partial_redc_model.hpp",
+      "sha256": "679872F980F54EFC654EC4136D2D4BD83E7D4698DA8E1B9D538114880D3DEBED"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/build-linux.sh",
+      "sha256": "517FAF701CD8640C130EAA2219D41DE5A8B603C2C85F392B93EBA5F7AB3C237A"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/main.hpp",
+      "sha256": "9C43AE5A407797C47E0FC5D70DD6D374850EFC3AC5373A941A6BCCCDF65700C5"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/Stella.cpp",
+      "sha256": "0F9500342AE4341D217BA1AAD42B51DAE73DD94D7AABCA095E9B531DE870BA52"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_execution_trace.hpp",
+      "sha256": "FC60AF4D64F180804F76DDF3CD90ADB5CF6116F71C0CCDF748221AB8C8A8539A"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_affine_roots.hpp",
+      "sha256": "DE5B8341AAA0E210C881601A0E3D6AB84A4B1D0E2E7C65BB90493AC367D8129D"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_root_progression.hpp",
+      "sha256": "E9BE01E86C5EDA31DDC8F7DAB60FF9563C97D8CAD6D67ED18A474DF9CA9AA085"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/tools.hpp",
+      "sha256": "5B9C7DDBCF84D9C52150697841E500F282B60D04D8EA1D915738FDF0FBBBB26D"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/Client.hpp",
+      "sha256": "98BF6D442DBBDC1369CDC7594090D9859C086D057C2DC1FE545744938FDF19F5"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/Stella.hpp",
+      "sha256": "CC87507F65F12E4DC0AE8DF3E7AB51CE615BFCE1408320FB103B126A236938CA"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/LICENSE",
+      "sha256": "0CCC54F576070B9401AD8E1AEBA5D83FD7F29D0B7607812FFB1920F598584937"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_affine_frontier.hpp",
+      "sha256": "669B3ACF3B52D459A56B135043E0296FB7780C8575969D299CAB40920920CA6C"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_priority_queue.hpp",
+      "sha256": "DD02B60BAEB1CF97809414FBBFA3509822477F6CDC568FAB516E16DFD1C3E152"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_platform.hpp",
+      "sha256": "D81C9AEA76A364406CC854C17F11050DDD1022E1DE969E3F055D3BCFB4F1E5B3"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/StratumClient.cpp",
+      "sha256": "D70F2C4D1ABDC3F250F96DE9C829D9948BC08A04CFAEB718208278FB7C4081CF"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_trace_runtime.hpp",
+      "sha256": "E8AC6CB8DEAB21E221A562E6C86627D8279E07D983AE6439FCA7BD5A3CD9FAD2"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_min5_deep_calendar.hpp",
+      "sha256": "1D4632D57B5C015F7931A95E8E935C815FF76686B12F943EA1C09CC1B60DFA50"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/Client.cpp",
+      "sha256": "542A0A09A7C17A3A7FFF047A8636095924CFAADF170EBBFCCE54D0FFDB6E6FB1"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/debian_tuple_science.hpp",
+      "sha256": "C4185301CA2CBF09E646EF95B3ABB687DDAC9DCE9811022B6ACC5A75667A9A05"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/wallet_rpc_result.hpp",
+      "sha256": "486B17B7650CF80402217F0E56276DBA2C158F4E3D85E5B1D56986C46C5848D2"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_min5_admission.hpp",
+      "sha256": "C9F1D84084795A1055099149BA50650A9595DA2F90235FB6B297E81B9139808D"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/native_cpu_features.hpp",
+      "sha256": "43A7BDED8454FD403C17A86EF07380CF510A4C9F9D63281C91E16CC27BE1B420"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/external/mod_1_2_avx_win.sed",
+      "sha256": "A43C80B564A6B2C634B2309FF70B26DFC77D834BA900F162CABA8FFC5F22CD0E"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/external/win64_presieve_abi.S",
+      "sha256": "0BB790E6666F698A408254E9081534B089B4C3465FAFC999B72450C116C9462E"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/external/gmp_util.h",
+      "sha256": "AF2DF5E1FD31CB29D414D7859C68051B52617BFFF4575B6ABC140F0E4A1BE0A7"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/external/mod_1_2_avx.asm",
+      "sha256": "1133A9ABB6E7CCC6B54D9F4831B59FD4939B293FADD92C0D106832A48CC266B9"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/external/mod_1_4.asm",
+      "sha256": "EF9FBBC2917A443E76D19DA31B2D6CA5C53DDDAEFEA28426377B2BEE22438318"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/external/mod_1_2_avx2.asm",
+      "sha256": "4D64BDA4B92AC797A0A50482D3F13360B3A09B1D3F809D27E661924EA3A8DF04"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/external/mod_1_4_win.asm",
+      "sha256": "06801A0E8872E7AC586AD6FC85E944103CABEA3CF543A81EFFFCEFCE211B01D4"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/external/picosha2.h",
+      "sha256": "4D3B183D9C735F20CEA06C006D910F16C79427620AE0EAC385DC6C764DE2B11F"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/ispc/primetest.s",
+      "sha256": "42C28F9753B71B3B1013318BF6C6C851625BC06B8BD3AC75B44758B4EA21AC2E"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/ispc/primetest512.h",
+      "sha256": "CB565DC46CEBEAB24BB2F6DFA6BCC514827D56D3D6D9CB100EFA091FFADE9346"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/ispc/build.sh",
+      "sha256": "2F2893AFE8834338D7D3F2EC7BE6B2AAF6EF50EE7A729AE78147E318318DFD08"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/ispc/fermat.h",
+      "sha256": "BF08A301A930D5C3B73967AA1D4B5EA12ACFBDAFFB1AACE413B51763C3D04A10"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/ispc/primetest_win.sed",
+      "sha256": "D57C82727BD08EDF368286C1F46EEEE74452BA63FC075F5871133374C03C0C7E"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/ispc/prime-gmp.h",
+      "sha256": "A311344D5316A1884B85D13B079312C07294DE5ACC25B4ABF87CD0C75FF70674"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/ispc/primetest512.s",
+      "sha256": "4A6CA06FE175AB3D2153B0916762FBE06B5875F260F63224AD1064386348C587"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/ispc/fermat.cpp",
+      "sha256": "654A7A5A2102DDBCFE7060AC9F4CBA8879026FB7DC2E67861D0FD64B33E7C033"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/ispc/primetest.ispc",
+      "sha256": "BF79CFA66CB177E8C4B0DECFCBE26AF6E5B9357B0AD1544281E8C1C20971D76D"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/ispc/primetest.h",
+      "sha256": "ADB7BA508C80FE74894E636E0E3BFFDB9626F4B880E4C9CF49E1D853DE1F3CA3"
+    },
+    {
+      "path": "source/riecoin-cpu-native-ifma/third_party/nlohmann/json.hpp",
+      "sha256": "9BEA4C8066EF4A1C206B2BE5A36302F8926F7FDC6087AF5D20B417D0CF103EA6"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/BUILD-BACKEND.ps1",
+      "sha256": "B79C064DF6D26FA071A374DFF0F9B842965BC3B2F7FAF64846BA4313513318B0"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/network/riecoin_strict_science_q9.hpp",
+      "sha256": "B237A72230FB66BA20B48B663610D0BE8FD144D5E6BCC1223937F0FCF2590A01"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/network/riecoin_stratum_protocol.hpp",
+      "sha256": "32F082D5B371479D8CB10A0903C4E19238A1AE93022B8C8F5F76A3E5EDF93840"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/network/riecoin_stage_bridge.cpp",
+      "sha256": "88EF61707084276D6DD3A87061D9BBDB51D8312B60161E5697E65564B16D6747"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/network/riecoin_stage_bridge.hpp",
+      "sha256": "88F9A78BA7054B406A376F4113EB450E24A7D824EE1E8B8DDF3E8B14CEADECC5"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/network/CMakeLists.txt",
+      "sha256": "E118CC93CA140E12A657335592348C04780FC497F4F47498157EAB5D856EB89B"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/network/riecoin_network_backend.cpp",
+      "sha256": "599D8183430517F1EA0EFE3DB82AF7950EFE25F98ABBE2A9A836F86DE55115C4"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/network/riecoin_stratum_protocol.cpp",
+      "sha256": "59DB5D2D10C62EA61D916745A8D91B76FA983CCFAC1F2892045A14A5526265B4"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/network/rc2_posix.hpp",
+      "sha256": "215098C525BA179359DD4B2DD6664866BEF50C5CCC15D4544FE0C0180888A036"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/network/riecoin_pool_ingress.hpp",
+      "sha256": "506881A0DC208FE83177FB28F4BF820C53C9017704E7ACED935527E8EDF1F116"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/network/debian_tuple_science.hpp",
+      "sha256": "C4185301CA2CBF09E646EF95B3ABB687DDAC9DCE9811022B6ACC5A75667A9A05"
+    },
+    {
+      "path": "source/riecoin-network-backend-silver/src/experimental/riecoin_production_window.hpp",
+      "sha256": "899EDA2C78E0947467E6106AD29DF9C54C160C0C1B4FE637495720C544729026"
+    },
+    {
+      "path": "source/riecoin-bronze-r167/cpu-b231-r167-persistent-offset-grid-20260829/src/riecoin_ifma52_fermat.hpp",
+      "sha256": "5151934F5B8A0754428A78268AA05CDB3DC7A6C80B75FC04F9AE2FCCC5013104"
+    }
+  ],
+  "support": "Boost.JSON static; distro GMP/OpenSSL/curl dynamic; actual Debian12 build",
+  "tests": [
+    "GMP science arithmetic fixture passed",
+    "backend protocol-and-stage-fixtures 1/1 passed"
+  ],
+  "boundary": "Source closure and closed fixtures; new GPU live mining and Debian13 not qualified"
+}

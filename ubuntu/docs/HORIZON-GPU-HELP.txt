@@ -1,0 +1,45 @@
+usage: riecoin-gpu [-help]
+                   (--version | --init-config FILE | --check | --self-test | --mine | --status | --stop | --prepare-data DIRECTORY | --list-devices)
+                   [--gpu INDEX_OR_UUID] [--data-dir DATA_DIR] [--basis BASIS]
+                   [--config FILE] [--state-dir STATE_DIR]
+                   [--duration SECONDS] [--session-seconds SECONDS] [--json]
+                   [--console {auto,table,lines}] [--no-color]
+
+Riecoin GPU / R346 (native per-job preparation) - standalone pool miner; no UI
+required.
+
+options:
+  -help, --help, -h     show this help and exit
+  --version             show packaged engine versions
+  --init-config FILE    create a disabled pool config and account template;
+                        never overwrite
+  --check               verify package, config and account binding; no mining
+  --self-test           run backend protocol/proof tests; no pool or GPU work
+  --mine                mine in foreground; Ctrl+C requests a graceful drain
+  --status              show the owned backend status
+  --stop                request graceful stop of the backend in --state-dir
+  --prepare-data DIRECTORY
+                        generate and SHA-256-verify deterministic tables
+                        locally; no GPU or pool needed
+  --list-devices        list NVIDIA GPUs detected by the installed driver
+  --gpu INDEX_OR_UUID   GPU selection; automatic only when exactly one GPU is
+                        visible
+  --data-dir DATA_DIR   directory containing generated base/ and wide/
+                        admission tables
+  --basis BASIS         generated prime/inverse basis file
+  --config FILE         pool JSON created by --init-config and completed by
+                        you
+  --state-dir STATE_DIR
+                        private state directory; use a distinct directory per
+                        running instance
+  --duration SECONDS    request drain after this duration; 0 = continuous;
+                        startup is included
+  --session-seconds SECONDS
+                        maximum GPU work duration, >=30; default 3600; new
+                        network work can end it earlier
+  --json                print filtered machine-readable events instead of the
+                        readable mining console
+  --console {auto,table,lines}
+                        interactive dashboard or append-only text; auto uses
+                        table on a terminal
+  --no-color            disable terminal dashboard colors

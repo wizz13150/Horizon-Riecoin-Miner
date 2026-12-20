@@ -1,0 +1,22 @@
+{
+  "schema": "horizon-riecoin-cli-package-v1",
+  "engine": "gpu",
+  "release": "RC9",
+  "platforms": {
+    "windows-x64": {
+      "backend": "bin/riecoin-network-backend.exe",
+      "stage": "bin/riecoin-r346.exe",
+      "sha256": {
+        "bin/riecoin-network-backend.exe": "69C5180BC0A14A7ED7946DFCCA7E132C28C49D01DB64292245F8CA42275C77EE",
+        "bin/riecoin-r346.exe": "A6420C74ED130089682916B37EE2F05A7F139436059F851C3777F05AD215D36F",
+        "bin/data-generator.exe": "324149642684D63FDAE0F7EF940CA70A3BAA46604F66F485EFBDBABCDA109406"
+      },
+      "backend_contract": {
+        "pool_credentials": "account_file",
+        "minimum_prime_count": [
+          5
+        ]
+      }
+    }
+  }
+}

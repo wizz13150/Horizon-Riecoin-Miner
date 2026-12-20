@@ -1,0 +1,17 @@
+Configuration file line syntax: Key = Value
+Same syntax for the command line options.
+Available options are documented here. https://github.com/Pttn/rieMiner
+Guides with configuration file examples can also be found here. https://riecoin.xyz/rieMiner
+Use default rieMiner.conf configuration file
+	./rieMiner
+Custom configuration file
+	./rieMiner existingConfigFile.conf
+Custom configuration file and command line options
+	./rieMiner existingConfigFile.conf Option1=Value1 "Option2 = Value2" Option3=WeirdValue\!\!
+No configuration file and command line options (a file named 'dummy' must not exist)
+	./rieMiner dummy Option1=Value1 "Option2 = Value2" Option3=WeirdValue\!\!
+Examples:
+	./rieMiner Benchmark.conf
+	./rieMiner SoloMining.conf Threads=7
+	./rieMiner noconffile Mode=Pool Host=mining.example.com Port=5000 Username=username.worker Password=password
+Press Enter to continue...

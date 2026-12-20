@@ -1,0 +1,16 @@
+{
+  "release": "RC9",
+  "status": "candidate",
+  "platform": "Windows",
+  "engine_sha256": "A6420C74ED130089682916B37EE2F05A7F139436059F851C3777F05AD215D36F",
+  "engine_match": "full",
+  "base_sha256": "1DBFDE78E3D9FB55386449FD8580A8EB2F73F714E3245F7B617E70606E46AA5F",
+  "trace_limit": 262144,
+  "source_binding": "A21bk + full network range (claude20-34, dense floor 288), built on WIZZ 13 Dec",
+  "validated": [
+    "offline replays 600/800/1000/1132 bits on RTX 3090, verdict PASS, 1132 counters identical to Linux"
+  ],
+  "pending": [
+    "blocks/day over 24 h"
+  ]
+}

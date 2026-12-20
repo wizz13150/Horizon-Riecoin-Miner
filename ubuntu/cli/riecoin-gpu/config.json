@@ -1,0 +1,27 @@
+{ // GPU mining configuration
+  "schema": "horizon-riecoin-config-v1", // Format version
+  "gpu": { // Startup GPU selection
+    "count": "auto", // GPUs: auto or count
+    "devices": [{"id": "all"}] // 1-based IDs or all
+  }, // End GPU selection
+  "pool": { // --mode pool
+    "network_mining_enabled": false, // Enable pool mining
+    "network": "mainnet", // Mainnet only
+    "host": "Stelo.xyz", // Pool host
+    "port": 2005, // Pool TCP port
+    "minimum_prime_count": 5, // Minimum PRPs: 5..7
+    "payout_address": "", // Pool payout address
+    "username": "", // Address and worker
+    "password": "" // Pool password
+  }, // End pool
+  "solo": { // --mode solo
+    "network_mining_enabled": false, // Enable wallet mining
+    "rpc_host": "127.0.0.1", // Wallet RPC host
+    "rpc_port": 28332, // Wallet RPC port
+    "rpc_username": "", // RPC username
+    "rpc_password": "", // RPC password
+    "payout_address": "", // Mining address
+    "rpc_scheme": "http", // http or https
+    "rpc_path": "/" // Wallet RPC path
+  } // End solo
+} // End configuration
